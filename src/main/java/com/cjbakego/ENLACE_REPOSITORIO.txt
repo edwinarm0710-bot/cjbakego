@@ -1,0 +1,12 @@
+===================================================================
+EVIDENCIA GA7-220501096-AA3-EV01.
+- CONSTRUCCIÓN DE SOFTWARE CON FRAMEWORK
+ESTUDIANTE: EDWIN ANDRÉS RODRÍGUEZ MARTINEZ
+PROGRAMA: ADSO - FICHA 3235895
+===================================================================
+
+REPOSITORIO EN GITHUB:
+https://github.com/edwinarm0710-bot/cjbakego
+
+PROYECTO: CJBakeGo (Backend REST API - Spring Boot & MySQL)
+===================================================================
